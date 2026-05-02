@@ -1,0 +1,38 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*_venv/
+fir_venv/
+
+# PyInstaller build artifacts (keep the .spec source)
+build/
+dist/
+
+# Secrets / environment
+.env
+.env.local
+
+# Logs
+*.log
+log.txt
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
